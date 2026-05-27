@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Scrollable Body -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Premium Header -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:id="@+id/tvHeaderSalutation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GOOD MORNING"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#888888"
+                    android:letterSpacing="0.08" />
+
+                <TextView
+                    android:id="@+id/tvDriverDashboardName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tvHeaderSalutation"
+                    android:text="DRIVER #882"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:layout_marginTop="2dp" />
+
+                <!-- Deliveries counter on right side -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="DELIVERIES"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:textColor="#888888"
+                        android:letterSpacing="0.05" />
+
+                    <TextView
+                        android:id="@+id/tvDeliveriesCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <!-- Estimated Route Duration Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#000000">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/tvRouteDurationLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ESTIMATED ROUTE DURATION"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:textColor="#AAAAAA"
+                        android:letterSpacing="0.08" />
+
+                    <TextView
+                        android:id="@+id/tvRouteDurationVal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tvRouteDurationLabel"
+                        android:text="2h 45m"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:layout_marginTop="4dp" />
+
+                    <!-- Route path icon representation -->
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignTop="@id/tvRouteDurationVal"
+                        android:src="@android:drawable/ic_menu_compass"
+                        app:tint="#FFFFFF"
+                        android:contentDescription="Path" />
+
+                    <!-- Start Route Button -->
+                    <Button
+                        android:id="@+id/btnStartRoute"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_below="@id/tvRouteDurationVal"
+                        android:layout_marginTop="20dp"
+                        android:backgroundTint="#FFFFFF"
+                        android:text="START ROUTE"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.08" />
+
+                </RelativeLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Section Title: Delivery Queue -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DELIVERY QUEUE"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:letterSpacing="0.02" />
+
+                <TextView
+                    android:id="@+id/tvPrioritySort"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="Priority Sort"
+                    android:textSize="11sp"
+                    android:textColor="#888888"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+            </RelativeLayout>
+
+            <!-- Delivery List Container -->
+            <LinearLayout
+                android:id="@+id/llDeliveryQueueContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Empty Queue indicator -->
+            <TextView
+                android:id="@+id/tvEmptyQueueMsg"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:gravity="center"
+                android:text="No assigned deliveries in queue.\nEnjoy your break!"
+                android:textColor="#888888"
+                android:textSize="13sp"
+                android:lineSpacingMultiplier="1.3"
+                android:background="#F9F9F9"
+                android:layout_marginBottom="24dp"
+                android:visibility="gone" />
+
+            <!-- Route Overview Map Graphic -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cvRouteOverview"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#1A1A1A">
+
+                    <!-- Simulated grid maps background -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.3"
+                        android:src="@android:drawable/ic_dialog_map"
+                        android:contentDescription="Map grid representation" />
+
+                    <!-- Route Path overlay simulation -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_text"
+                        android:alpha="0.05" />
+
+                    <!-- Route Overview Pill -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ROUTE OVERVIEW"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:background="#FFFFFF"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="4dp"
+                        android:layout_margin="16dp" />
+
+                </RelativeLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Bottom Console Info -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#F9F9F9"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:id="@+id/tvDriverDashboardVehicle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Vehicle: Motorcycle"
+                    android:textSize="12sp"
+                    android:textColor="#555555"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/tvDriverLicense"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="License No: --"
+                    android:textSize="12sp"
+                    android:textColor="#555555" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

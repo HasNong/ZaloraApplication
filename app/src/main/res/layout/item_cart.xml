@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Checkbox to select item -->
+        <CheckBox
+            android:id="@+id/cbSelectItem"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:checked="true" />
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/ivCartImage"
+            android:layout_width="80dp"
+            android:layout_height="105dp"
+            android:layout_toEndOf="@id/cbSelectItem"
+            android:scaleType="centerCrop"
+            android:background="#F5F5F5"
+            android:layout_marginStart="4dp" />
+
+        <!-- Delete X icon in the top right -->
+        <ImageView
+            android:id="@+id/btnCartDelete"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            app:tint="#888888"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Details Info Column -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/ivCartImage"
+            android:layout_toStartOf="@id/btnCartDelete"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:orientation="vertical">
+
+            <!-- Brand -->
+            <TextView
+                android:id="@+id/tvCartBrand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEW BALANCE"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#333333" />
+
+            <!-- Product Name -->
+            <TextView
+                android:id="@+id/tvCartName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="204L Classic Lifestyle Shoes"
+                android:textColor="#666666"
+                android:textSize="13sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="1dp" />
+
+            <!-- Dynamic Pills Row (Size, Qty, Stock Alert) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+
+                <!-- Size Pill -->
+                <TextView
+                    android:id="@+id/tvCartVariant"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Size: EU 38.5"
+                    android:textSize="11sp"
+                    android:textColor="#333333"
+                    android:background="@drawable/bg_capsule_pill"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp"
+                    android:layout_marginEnd="6dp" />
+
+                <!-- Qty Pill -->
+                <TextView
+                    android:id="@+id/tvCartQtyLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Qty: 1 ▾"
+                    android:textSize="11sp"
+                    android:textColor="#333333"
+                    android:background="@drawable/bg_capsule_pill"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp"
+                    android:layout_marginEnd="6dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Stock Alert Warning Pill -->
+                <TextView
+                    android:id="@+id/tvCartAlert"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4 left"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#D32F2F"
+                    android:background="@drawable/bg_red_capsule_pill"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="3dp" />
+
+            </LinearLayout>
+
+            <!-- Return Policy -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⤺ 30 Days Free Return | T&amp;C Apply"
+                android:textColor="#888888"
+                android:textSize="10sp"
+                android:layout_marginTop="6dp" />
+
+            <!-- Price & Slashed Original Price Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <!-- Red Active Price -->
+                <TextView
+                    android:id="@+id/tvCartPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Php 5,596.00"
+                    android:textColor="#D32F2F"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginEnd="8dp" />
+
+                <!-- Slashed Original Price -->
+                <TextView
+                    android:id="@+id/tvCartOriginalPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Php 6,995.00"
+                    android:textColor="#888888"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="8dp" />
+
+                <!-- Percentage discount label -->
+                <TextView
+                    android:id="@+id/tvCartDiscountPercentage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-20%"
+                    android:textColor="#D32F2F"
+                    android:textStyle="bold"
+                    android:textSize="11sp"
+                    android:background="@drawable/bg_red_capsule_pill"
+                    android:paddingHorizontal="5dp"
+                    android:paddingVertical="1dp" />
+
+            </LinearLayout>
+
+            <!-- Voucher Banner at Bottom of card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFF9C4"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:id="@+id/tvCartCouponLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🎟  Php 1,399 off"
+                    android:textColor="#F57F17"
+                    android:textStyle="bold"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=">"
+                    android:textColor="#F57F17"
+                    android:textStyle="bold"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog_round">
+
+    <!-- Header Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EDIT SHIPPING ADDRESS"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:letterSpacing="0.08"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Label: Recipient Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RECIPIENT NAME"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#888888"
+        android:letterSpacing="0.04"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etDlgRecipientName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_text"
+        android:hint="e.g. Han Song Carllll Malalay"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:textColorHint="#CCCCCC"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Label: Street Address -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STREET ADDRESS"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#888888"
+        android:letterSpacing="0.04"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etDlgStreetAddress"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_text"
+        android:hint="e.g. 123 Main Street"
+        android:inputType="textPostalAddress"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:textColorHint="#CCCCCC"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Label: Province -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PROVINCE"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#888888"
+        android:letterSpacing="0.04"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Province Selector Dropdown -->
+    <Spinner
+        android:id="@+id/spinnerDlgProvince"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_text"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Label: City / Town -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CITY / TOWN"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#888888"
+        android:letterSpacing="0.04"
+        android:layout_marginBottom="6dp" />
+
+    <!-- City/Town Selector Dropdown -->
+    <Spinner
+        android:id="@+id/spinnerDlgCity"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_text"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Label: Zip Code -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ZIP CODE"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#888888"
+        android:letterSpacing="0.04"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etDlgZipCode"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_text"
+        android:hint="e.g. 2103"
+        android:inputType="number"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:textColorHint="#CCCCCC"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Save Action Button -->
+    <Button
+        android:id="@+id/btnDlgSave"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="SAVE ADDRESS"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#000000"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Cancel Action Button -->
+    <Button
+        android:id="@+id/btnDlgCancel"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="CANCEL"
+        android:textColor="#000000"
+        android:backgroundTint="#FFFFFF"
+        android:background="@drawable/bg_input_text"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:letterSpacing="0.08" />
+
+</LinearLayout>

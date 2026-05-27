@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "347354797744",
+    "firebase_url": "https://zaloramalalay-6eb75-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "zaloramalalay-6eb75",
+    "storage_bucket": "zaloramalalay-6eb75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347354797744:android:e6d389f216ae11bd970d75",
+        "android_client_info": {
+          "package_name": "com.example.zaloraapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFiPhHVFVsC64lZdcwmc5z6v9XiRJghQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

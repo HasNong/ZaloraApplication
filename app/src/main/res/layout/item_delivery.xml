@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Time Slot Pill -->
+        <TextView
+            android:id="@+id/tvDeliveryRowTimeSlot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="09:00 - 11:00"
+            android:textSize="11sp"
+            android:textColor="#555555"
+            android:textStyle="bold"
+            android:background="#F0F0F0"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Action / Options Button (3 dots) -->
+        <ImageView
+            android:id="@+id/ivDeliveryRowMenu"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:src="@android:drawable/ic_menu_more"
+            android:contentDescription="Options"
+            app:tint="#888888"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Customer Name -->
+        <TextView
+            android:id="@+id/tvDeliveryRowRecipient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDeliveryRowTimeSlot"
+            android:layout_toStartOf="@id/ivDeliveryRowMenu"
+            android:text="ALEXANDER CHEN"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:letterSpacing="0.02"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Address Pin Row -->
+        <LinearLayout
+            android:id="@+id/llAddressRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDeliveryRowRecipient"
+            android:orientation="horizontal"
+            android:gravity="top"
+            android:layout_marginBottom="14dp">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@android:drawable/ic_menu_mylocation"
+                app:tint="#666666"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="Pin" />
+
+            <TextView
+                android:id="@+id/tvDeliveryRowAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="88 Marina Blvd, Level 15-02, Tower 2, Singapore 018989"
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:lineSpacingMultiplier="1.2" />
+
+        </LinearLayout>
+
+        <!-- Bottom Badge Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/llAddressRow"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Item Count Badge -->
+            <TextView
+                android:id="@+id/tvDeliveryRowQtyBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 ITEMS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_marginEnd="16dp"
+                android:drawableStart="@android:drawable/ic_menu_gallery"
+                android:drawablePadding="4dp" />
+
+            <!-- Express Priority Badge -->
+            <TextView
+                android:id="@+id/tvDeliveryRowPriorityBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EXPRESS"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#E74C3C"
+                android:background="#FDF2F2"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:visibility="visible" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

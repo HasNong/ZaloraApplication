@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".ZaloraApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/zalora_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/zalora_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ZaloraApplication"
+        tools:targetApi="31">
+        
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".customer.CustomerHomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.ProductDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.CheckoutActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.OrderDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".seller.SellerHomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".seller.AddProductActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".driver.DriverHomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".driver.DeliveryDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.CategoryProductsActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

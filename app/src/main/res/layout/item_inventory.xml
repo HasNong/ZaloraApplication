@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="1dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Square Thumbnail Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="95dp"
+            android:layout_height="95dp"
+            app:cardCornerRadius="6dp"
+            app:cardElevation="0dp"
+            android:layout_marginEnd="16dp"
+            android:layout_gravity="top">
+
+            <ImageView
+                android:id="@+id/ivInventoryProductImg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:background="#EEEEEE"
+                android:contentDescription="Product Image" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Product details container -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- SKU ID -->
+            <TextView
+                android:id="@+id/tvInventorySku"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SKU: ZAL-882910"
+                android:textColor="#888888"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.04" />
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvInventoryProductName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MINIMALIST WOOL OVERCOAT"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:layout_marginTop="4dp" />
+
+            <!-- Category -->
+            <TextView
+                android:id="@+id/tvInventoryCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OUTERWEAR / COATS"
+                android:textColor="#BBBBBB"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02"
+                android:layout_marginTop="2dp" />
+
+            <!-- Status Pill Tag -->
+            <TextView
+                android:id="@+id/tvInventoryStatusTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="●  LIVE"
+                android:textColor="#27AE60"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_dialog_round"
+                android:backgroundTint="#F0F9F4"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Price -->
+            <TextView
+                android:id="@+id/tvInventoryPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₱249.00"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Stock quantity -->
+            <TextView
+                android:id="@+id/tvInventoryStock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="124 units"
+                android:textColor="#666666"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Action buttons row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnInventoryEdit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EDIT"
+                    android:textColor="#000000"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08"
+                    android:layout_marginEnd="16dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/btnInventoryAction"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HIDE"
+                    android:textColor="#888888"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
